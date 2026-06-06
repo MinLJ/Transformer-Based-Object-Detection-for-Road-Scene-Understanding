@@ -1,0 +1,9 @@
+﻿model,scenario,num_images,num_records,avg_num_detections_reported,avg_num_detections_all,avg_num_detections_road,avg_confidence_reported,avg_confidence_all,avg_confidence_road,avg_inference_time_sec,avg_fps
+RT-DETR-L,01_Daytime_normal,5,5,35.0,35.0,34.6,0.5881,0.5881,0.5904,0.1622,7.826
+RT-DETR-L,02_Night_lowlight,5,5,26.0,26.0,25.0,0.5568,0.5568,0.566,0.2654,4.09
+RT-DETR-L,03_Occlusion_crowded,5,5,43.0,43.0,41.2,0.5688,0.5688,0.5755,0.2588,4.182
+RT-DETR-L,04_Small_distant,5,5,37.4,37.4,36.0,0.551,0.551,0.5539,0.2171,4.904
+YOLOv8n,01_Daytime_normal,5,5,13.4,13.4,13.4,0.5352,0.5352,0.5352,0.1659,8.418
+YOLOv8n,02_Night_lowlight,5,5,8.4,8.4,8.0,0.5217,0.5217,0.5237,0.2373,4.822
+YOLOv8n,03_Occlusion_crowded,5,5,16.6,16.6,16.0,0.504,0.504,0.503,0.2209,4.964
+YOLOv8n,04_Small_distant,5,5,13.4,13.4,13.2,0.4956,0.4956,0.4976,0.1882,5.926

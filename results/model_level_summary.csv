@@ -1,0 +1,3 @@
+﻿model,num_images,avg_num_detections,avg_confidence,avg_inference_time_sec,avg_fps
+RT-DETR-L,40,48.9,0.48943000000000003,0.21586500000000003,5.242
+YOLOv8n,40,13.8,0.503505,0.19002,6.29475

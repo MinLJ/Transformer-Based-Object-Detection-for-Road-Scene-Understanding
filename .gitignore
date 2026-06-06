@@ -1,0 +1,40 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Model weights and exported models
+weights/
+*.pt
+*.pth
+*.onnx
+*.engine
+*.torchscript
+
+# Large output folders
+outputs/runs/
+results/runs/
+figures/runs/
+
+# Ultralytics default runs
+runs/
+
+# Temporary files
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local IDE files
+.vscode/
+.idea/
